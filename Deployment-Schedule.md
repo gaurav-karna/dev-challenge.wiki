@@ -1,6 +1,7 @@
 To be installed on GCP @ gkarna.com
 
 Install on VPS
+- nginx + gunicorn
 - virtualenv
 - MongoDB 3.6 (via brew)
 - Python 3.7.1
