@@ -9,4 +9,4 @@ Install on VPS
 
 Tasks
 - run migrations
-- createsuperuser (save email + pw)
+- createsuperuser (via python3 manage.py createsuperuser // save email + pw)
