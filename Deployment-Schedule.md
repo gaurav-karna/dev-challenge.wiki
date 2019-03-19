@@ -8,5 +8,5 @@ Install on VPS
 - Djongo (via pip)
 
 Tasks
-- run migrations
+- makemigrations + migrate
 - createsuperuser (via python3 manage.py createsuperuser // save email + pw)
