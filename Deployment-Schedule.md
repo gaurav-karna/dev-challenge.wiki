@@ -1,0 +1,8 @@
+To be installed on GCP @ gkarna.com
+
+Install on VPS
+- virtualenv
+- MongoDB 3.6 (via brew)
+- Python 3.7.1
+- Django 2.1.4
+- Djongo (via pip)
