@@ -6,3 +6,6 @@ Install on VPS
 - Python 3.7.1
 - Django 2.1.4
 - Djongo (via pip)
+
+Tasks
+- createsuperuser (save email + pw)
